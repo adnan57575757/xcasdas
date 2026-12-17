@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090608">
+  <title>For Vandu ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div><div class="hearts" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" onclick="showPage('home');return false;">A <span>♥</span> V</a>
+    <div class="top-actions"><span class="music-label" id="musicLabel">A song for you</span><button class="music-btn" id="musicToggle" aria-label="Play music">♫</button></div>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <p class="eyebrow">A LITTLE WORLD, MADE JUST FOR YOU</p>
+        <div class="hero-heart">♥</div>
+        <h1>Happy Birthday,<br><em>Vandu.</em></h1>
+        <p class="lead">Today, the world gets to celebrate someone who makes mine brighter.</p>
+        <p class="signature">With all my love, <span>Aman</span></p>
+        <button class="primary-btn" onclick="showPage('memories')">Open your surprise <span>↗</span></button>
+        <div class="hint">MADE WITH LOVE · JUST FOR YOU</div>
+      </div>
+    </section>
+
+    <section class="page" id="memories">
+      <div class="section-wrap">
+        <p class="eyebrow">CHAPTER ONE · LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2>Our <em>memories.</em></h2>
+        <p class="section-intro">A few moments I'd keep forever. Tap a photo to see it closer.</p>
+        <div class="gallery" id="gallery">
+          <button class="photo-card" data-photo="1"><img src="photo-1.jpg" alt="Memory 1"><span>Memory 01</span></button>
+          <button class="photo-card" data-photo="2"><img src="photo-2.jpg" alt="Memory 2"><span>Memory 02</span></button>
+          <button class="photo-card" data-photo="3"><img src="photo-3.jpg" alt="Memory 3"><span>Memory 03</span></button>
+          <button class="photo-card" data-photo="4"><img src="photo-4.jpg" alt="Memory 4"><span>Memory 04</span></button>
+          <button class="photo-card" data-photo="5"><img src="photo-5.jpg" alt="Memory 5"><span>Memory 05</span></button>
+          <button class="photo-card" data-photo="6"><img src="photo-6.jpg" alt="Memory 6"><span>Memory 06</span></button>
+        </div>
+        <p class="tiny-note">Replace these sample slots with your favourite photos in the assets/photos folder.</p>
+        <div class="nav-row"><button class="text-btn" onclick="showPage('home')">← Home</button><button class="primary-btn" onclick="showPage('letter')">Next chapter <span>↗</span></button></div>
+      </div>
+    </section>
+
+    <section class="page" id="letter">
+      <div class="letter-layout">
+        <p class="eyebrow">CHAPTER TWO · WORDS FROM THE HEART</p>
+        <h2>To my <em>Vandu.</em></h2>
+        <article class="letter-card">
+          <div class="letter-mark">“</div>
+          <p>My dearest Vandu,</p>
+          <p>Happy birthday to the person who makes ordinary days feel special. I hope today reminds you how loved, appreciated, and precious you are.</p>
+          <p>May this new year bring you the happiness you deserve, beautiful memories, and countless reasons to smile. No matter how many birthdays pass, I hope I always get to make this day a little more special for you.</p>
+          <p>Keep being your wonderful self. You mean more to me than words can ever explain.</p>
+          <p class="letter-sign">Forever cheering for you,<br><strong>Aman ❤️</strong></p>
+        </article>
+        <div class="nav-row"><button class="text-btn" onclick="showPage('memories')">← Memories</button><button class="primary-btn" onclick="showPage('quiz')">A little game <span>↗</span></button></div>
+      </div>
+    </section>
+
+    <section class="page" id="quiz">
+      <div class="section-wrap narrow">
+        <p class="eyebrow">CHAPTER THREE · JUST FOR FUN</p>
+        <h2>How well do you know <em>us?</em></h2>
+        <div class="quiz-card">
+          <div class="quiz-count" id="quizCount">QUESTION 1 OF 3</div>
+          <h3 id="question">What's one thing that makes our time together special?</h3>
+          <div class="answers" id="answers"></div>
+          <p class="quiz-feedback" id="feedback"></p>
+          <button class="primary-btn" id="nextQuestion" hidden>Next question ↗</button>
+        </div>
+        <p class="tiny-note">You can personalize the questions and answers in script.js.</p>
+        <div class="nav-row"><button class="text-btn" onclick="showPage('letter')">← Letter</button><button class="text-btn" onclick="showPage('cake')">Skip to cake →</button></div>
+      </div>
+    </section>
+
+    <section class="page" id="cake">
+      <div class="cake-wrap">
+        <p class="eyebrow">CHAPTER FOUR · MAKE A WISH</p>
+        <h2>A birthday wish <em>for you.</em></h2>
+        <p class="section-intro">Close your eyes, make a wish, and tap the candles.</p>
+        <div class="cake-scene">
+          <div class="flames"><button class="flame" aria-label="Blow out candle"></button><button class="flame" aria-label="Blow out candle"></button><button class="flame" aria-label="Blow out candle"></button></div>
+          <div class="candles"><i></i><i></i><i></i></div>
+          <div class="cake-top"></div><div class="cake-body"><span>Vandu</span></div><div class="cake-plate"></div>
+        </div>
+        <p class="cake-message" id="cakeMessage">Your wish is waiting…</p>
+        <button class="primary-btn" id="blowBtn">Make a wish ✨</button>
+        <div class="nav-row"><button class="text-btn" onclick="showPage('quiz')">← Quiz</button><button class="primary-btn" onclick="showPage('secret')">One last surprise <span>↗</span></button></div>
+      </div>
+    </section>
+
+    <section class="page" id="secret">
+      <div class="section-wrap narrow">
+        <p class="eyebrow">CHAPTER FIVE · A LITTLE SECRET</p>
+        <h2>One last thing, <em>Vandu.</em></h2>
+        <div class="secret-card">
+          <div class="lock-icon">♡</div>
+          <p>Some feelings deserve their own little space.</p>
+          <label for="secretInput">Enter the secret word</label>
+          <input id="secretInput" type="password" placeholder="A special word…">
+          <button class="primary-btn" id="unlockBtn">Unlock message</button>
+          <p class="error" id="secretError"></p>
+          <div class="revealed" id="revealed" hidden>
+            <h3>You are my favourite person. ❤️</h3>
+            <p>Thank you for being you, Vandu. I hope your birthday is as lovely as your heart. Love, Aman.</p>
+          </div>
+          <p class="tiny-note">Default password: <strong>vandu</strong> — change it in script.js.</p>
+        </div>
+        <div class="nav-row"><button class="text-btn" onclick="showPage('cake')">← Birthday cake</button><button class="primary-btn" onclick="showPage('finale')">Final page <span>↗</span></button></div>
+      </div>
+    </section>
+
+    <section class="page" id="finale">
+      <div class="hero finale-hero">
+        <p class="eyebrow">AND A THOUSAND MORE REASONS TO SMILE</p>
+        <div class="hero-heart">♥</div>
+        <h1>Keep shining,<br><em>Vandu.</em></h1>
+        <p class="lead">If I could wish one thing for you, it would be that you see yourself the way I see you: wonderful, rare, and so very loved.</p>
+        <p class="signature">Happy Birthday, <span>Vandu</span> ❤️</p>
+        <p class="signature">— Aman</p>
+        <button class="text-btn" onclick="showPage('home')">↺ Start again</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog"><button class="lightbox-close" id="lightboxClose">×</button><img id="lightboxImage" src="" alt="Expanded memory"></div>
+  <audio id="birthdaySong" src="assets/song.mp3" loop></audio>
+  <script src="script.js"></script>
+</body></html>
